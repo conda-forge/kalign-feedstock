@@ -118,7 +118,6 @@ Current release info
 | --- | --- | --- | --- |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-kalign-green.svg)](https://anaconda.org/conda-forge/kalign) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/kalign.svg)](https://anaconda.org/conda-forge/kalign) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/kalign.svg)](https://anaconda.org/conda-forge/kalign) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/kalign.svg)](https://anaconda.org/conda-forge/kalign) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-kalign--python-green.svg)](https://anaconda.org/conda-forge/kalign-python) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/kalign-python.svg)](https://anaconda.org/conda-forge/kalign-python) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/kalign-python.svg)](https://anaconda.org/conda-forge/kalign-python) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/kalign-python.svg)](https://anaconda.org/conda-forge/kalign-python) |
-| [![Conda Recipe](https://img.shields.io/badge/recipe-kalign3-green.svg)](https://anaconda.org/conda-forge/kalign3) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/kalign3.svg)](https://anaconda.org/conda-forge/kalign3) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/kalign3.svg)](https://anaconda.org/conda-forge/kalign3) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/kalign3.svg)](https://anaconda.org/conda-forge/kalign3) |
 
 Installing kalign
 =================
@@ -137,7 +136,7 @@ How to use
 <summary>With conda</summary>
 
 ```
-conda install kalign kalign-python kalign3
+conda install kalign kalign-python
 ```
 
 </details>
@@ -146,7 +145,7 @@ conda install kalign kalign-python kalign3
 <summary>With mamba</summary>
 
 ```
-mamba install kalign kalign-python kalign3
+mamba install kalign kalign-python
 ```
 
 </details>
@@ -156,9 +155,9 @@ mamba install kalign kalign-python kalign3
 
 ```
 # for adding to your local project
-pixi add kalign kalign-python kalign3
+pixi add kalign kalign-python
 # for installing globally
-pixi global install kalign kalign-python kalign3
+pixi global install kalign kalign-python
 ```
 
 </details>
@@ -278,5 +277,6 @@ Feedstock Maintainers
 =====================
 
 * [@Emrys-Merlin](https://github.com/Emrys-Merlin/)
+* [@TimoLassmann](https://github.com/TimoLassmann/)
 * [@sdvillal](https://github.com/sdvillal/)
 
