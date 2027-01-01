@@ -13,7 +13,7 @@
 #
 
 context:
-  version: "4.0.1"
+  version: "4.0.2"
 
 recipe:
   name: kalign-split
@@ -21,7 +21,7 @@ recipe:
 
 source:
   url: https://github.com/TimoLassmann/kalign/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 336703918b3ccb20d976940aca302887604e97b5dcfaf1bf0fbef80cc33be671
+  sha256: 461fa9dde5902b6a5bbb46a13a34e569af161bc679e6ed46924829f74e356bae
 
 build:
   number: 0
